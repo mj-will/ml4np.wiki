@@ -1,4 +1,4 @@
-# Introduction meeting 18-05-18
+### Introduction meeting 18-05-18
 
 Things to consider:
 * Root and PyRoot
@@ -9,3 +9,14 @@ Things to consider:
 * Get access to compute clusters
 
 We discussed the general direction of the project and what each of us will do.
+
+### Meeting 18-06-04
+
+Discussed what Rui and Adam have done so far:
+* Paper Rui is replicating: http://iopscience.iop.org/article/10.1088/1742-6596/368/1/012028/meta
+* Adam has compared various classifiers available within TMVA
+
+For the coming week:
+* Root and Root trees
+* Data
+* Look into NN and DNN in TMVA
