@@ -6,7 +6,7 @@
 
   The other environment variables were already set correctly, but `LD_LIBRARY_PATH` may need setting in other cases.
 
-  NOTE: If using [virtual environments](https://virtualenv.pypa.io/en/stable/) must specify `--python` flag for `python` in terminal.
+  NOTE: If using [virtual environments](https://virtualenv.pypa.io/en/stable/) must specify `--python` flag for `python` in terminal. In particular this varies form np-phi to npc16.
 
 * Versions of Python and ROOT
   
