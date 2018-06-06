@@ -6,6 +6,8 @@
 
   The other environment variables were already set correctly, but `LD_LIBRARY_PATH` may need setting in other cases.
 
+  NOTE: If using [virtual environments](https://virtualenv.pypa.io/en/stable/) must specify `--python` flag for `python` in terminal.
+
 * Versions of Python and ROOT
   
   The current version of ROOT is compiled for Python2.7. Whereas Anaconda has been installed for Python3.* When Using trying to import ROOT with Python3 the following error is produced:
