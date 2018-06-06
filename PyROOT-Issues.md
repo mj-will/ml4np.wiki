@@ -21,5 +21,5 @@
     File "/mnt/share/cern_CentOS7/root/v6.12.04/lib/cppyy.py", line 61, in <module>
       import libPyROOT as _backend
   ImportError: dynamic module does not define module export function (PyInit_libPyROOT)
-```
-  This [post]((https://root-forum.cern.ch/t/pyroot-import-error-pyinit-libpyroot/16263)) on the PyRoot forum verifies this error is caused by ROOT being compiled for Python2 
+  ```
+  This [post](https://root-forum.cern.ch/t/pyroot-import-error-pyinit-libpyroot/16263) on the PyRoot forum verifies this error is caused by ROOT being compiled for Python2 
