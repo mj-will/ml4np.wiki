@@ -23,3 +23,15 @@
   ImportError: dynamic module does not define module export function (PyInit_libPyROOT)
   ```
   This [post](https://root-forum.cern.ch/t/pyroot-import-error-pyinit-libpyroot/16263) on the PyRoot forum verifies this error is caused by ROOT being compiled for Python2 
+
+* ROOT not built with pyTMVA
+
+  When trying to run the provided Keras scripts encounter the error:
+
+  ```
+  Traceback (most recent call last):
+  File "ClassificationKeras.py", line 15, in <module>
+    TMVA.PyMethodBase.PyInitialize()
+  AttributeError: type object 'TMVA' has no attribute 'PyMethodBase'
+  ```
+  PyROOT forums [post](https://root-forum.cern.ch/t/tmva-has-no-attribute-pymethodbase/25105) point to ROOT not having PyTMVA enabled
