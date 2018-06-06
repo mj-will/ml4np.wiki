@@ -35,3 +35,11 @@
   AttributeError: type object 'TMVA' has no attribute 'PyMethodBase'
   ```
   PyROOT forums [post](https://root-forum.cern.ch/t/tmva-has-no-attribute-pymethodbase/25105) point to ROOT not having PyTMVA enabled
+
+* Missing packages on NP-Phi
+
+  Can't open jupyter notebook from terminal or from Anaconda. Following error:
+  ```
+  Gtk-Message: Failed to load module "pk-gtk-module"
+  Gtk-Message: Failed to load module "canberra-gtk-module"
+  ```
