@@ -10,7 +10,7 @@
 
 * Versions of Python and ROOT
   
-  The current version of ROOT is compiled for Python2.7. Whereas Anaconda has been installed for Python3.* When Using trying to import ROOT with Python3 the following error is produced:
+  The current version of ROOT is compiled for Python2.7. Whereas Anaconda has been installed for Python3.*. When trying to import ROOT with Python3 the following error is produced:
   ```
   Python 3.6.5 |Anaconda, Inc.| (default, Apr 29 2018, 16:14:56) 
   [GCC 7.2.0] on linux
@@ -36,12 +36,14 @@
     TMVA.PyMethodBase.PyInitialize()
   AttributeError: type object 'TMVA' has no attribute 'PyMethodBase'
   ```
-  PyROOT forums [post](https://root-forum.cern.ch/t/tmva-has-no-attribute-pymethodbase/25105) point to ROOT not having PyTMVA enabled
+  PyROOT forums [post](https://root-forum.cern.ch/t/tmva-has-no-attribute-pymethodbase/25105) point to ROOT not having PyTMVA enabled, possibly caused by Numpy not being installed when it was built.
 
 * Missing packages on NP-Phi
 
-  Can't open jupyter notebook from terminal or from Anaconda. Following error:
+  Can't open jupyter notebook from terminal or from Anaconda. get the following error:
   ```
   Gtk-Message: Failed to load module "pk-gtk-module"
   Gtk-Message: Failed to load module "canberra-gtk-module"
   ```
+
+  Can open jupyter on NPC16.
