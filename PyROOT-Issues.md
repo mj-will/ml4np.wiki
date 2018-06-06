@@ -1,3 +1,25 @@
-Issues so far:
-* Versions of Python3 are different on local machine and np-phi
-* PYTHONPATH variable
+* PYTHONPATH and other environment variables
+
+  Variable must be set correctly in .cshrc/.bashrc. For np-phi required:
+
+  `setenv PYTHONPATH "${CERN_ROOT}/lib:${ROOTSYS}/lib"`
+
+  The other environment variables were already set correctly, but `LD_LIBRARY_PATH` may need setting in other cases.
+
+* Versions of Python and ROOT
+  
+  The current version of ROOT is compiled for Python2.7. Whereas Anaconda has been installed for Python3.* When Using trying to import ROOT with Python3 the following error is produced:
+  ```
+  Python 3.6.5 |Anaconda, Inc.| (default, Apr 29 2018, 16:14:56) 
+  [GCC 7.2.0] on linux
+  Type "help", "copyright", "credits" or "license" for more information.
+  >>> import ROOT
+  Traceback (most recent call last):
+    File "<stdin>", line 1, in <module>
+    File "/mnt/share/cern_CentOS7/root/v6.12.04/lib/ROOT.py", line 24, in <module>
+      import cppyy
+    File "/mnt/share/cern_CentOS7/root/v6.12.04/lib/cppyy.py", line 61, in <module>
+      import libPyROOT as _backend
+  ImportError: dynamic module does not define module export function (PyInit_libPyROOT)
+```
+  This [post]((https://root-forum.cern.ch/t/pyroot-import-error-pyinit-libpyroot/16263)) on the PyRoot forum verifies this error is caused by ROOT being compiled for Python2 
