@@ -12,7 +12,7 @@
   
   The current version of ROOT is compiled for Python2.7. Whereas Anaconda has been installed for Python3.*. Can import ROOT in Python2.7 but when trying to import ROOT with Python3 the following error is produced:
   ```
-  Python 3.6.5 |Anaconda, Inc.| (default, Apr 29 2018, 16:14:56) 
+  Python 3.6.5 |Anaconda, Inc.| (default, Apr 29 2018, 16:14:
   [GCC 7.2.0] on linux
   Type "help", "copyright", "credits" or "license" for more information.
   >>> import ROOT
@@ -45,5 +45,12 @@
   Gtk-Message: Failed to load module "pk-gtk-module"
   Gtk-Message: Failed to load module "canberra-gtk-module"
   ```
-
   Can open jupyter on NPC16.
+
+* Conda enviroments
+
+  With current setup get issues when trying to activate environments using `conda activate <enviroment>`. The error produced is as follows:
+
+  ```
+  ```
+
