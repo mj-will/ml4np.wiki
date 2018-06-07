@@ -47,10 +47,39 @@
   ```
   Can open jupyter on NPC16.
 
+  UDPATE: Can now open juypter notebook but error `Gtk-Message: Failed to load module "canberra-gtk-module"` still appears
+
 * Conda enviroments
 
   With current setup get issues when trying to activate environments using `conda activate <enviroment>`. The error produced is as follows:
 
   ```
-  ```
+    CommandNotFoundError: Your shell has not been properly configured to use 'conda activate'.
+  If your shell is Bash or a Bourne variant, enable conda for the current user with
 
+      $ echo ". /home/clas12/anaconda2/etc/profile.d/conda.sh" >> ~/.bashrc
+
+  or, for all users, enable conda with
+
+      $ sudo ln -s /home/clas12/anaconda2/etc/profile.d/conda.sh /etc/profile.d/conda.sh
+
+  The options above will permanently enable the 'conda' command, but they do NOT
+  put conda's base (root) environment on PATH.  To do so, run
+
+      $ conda activate
+
+  in your terminal, or to put the base environment on PATH permanently, run
+
+      $ echo "conda activate" >> ~/.bashrc
+
+  Previous to conda 4.4, the recommended way to activate conda was to modify PATH in
+  your ~/.bashrc file.  You should manually remove the line that looks like
+
+      export PATH="/home/clas12/anaconda2/bin:$PATH"
+
+  ^^^ The above line should NO LONGER be in your ~/.bashrc file! ^^^
+
+  ```
+  This can fixed by removing the aforementioned line `PATH="/home/clas12/anaconda2/bin:$PATH"` (equivalent in `.cshrc`) and replacing it with `source ${ANACONDASYS}/etc/profile.d/conda.csh`. Though it is unclear if this might have some other consequences.
+
+  The alternate method for activating conda environments `source activate <enviroment>` fails with the error: `activate: No such file or directory.`. Presumably this requieres adding `activate` to the `.cshrc` file?
