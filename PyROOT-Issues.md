@@ -49,6 +49,10 @@
 
   UDPATE: Can now open juypter notebook but error `Gtk-Message: Failed to load module "canberra-gtk-module"` still appears
 
+* Jupyter for ROOT
+  
+  Need python package [metakernel](https://anaconda.org/conda-forge/metakernel) for stable ROOT kernel in jupyter
+
 * Conda enviroments
 
   With current setup get issues when trying to activate environments using `conda activate <enviroment>`. The error produced is as follows:
