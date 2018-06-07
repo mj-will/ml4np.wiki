@@ -80,6 +80,6 @@
   ^^^ The above line should NO LONGER be in your ~/.bashrc file! ^^^
 
   ```
-  This can fixed by removing the aforementioned line `PATH="/home/clas12/anaconda2/bin:$PATH"` (equivalent in `.cshrc`) and replacing it with `source ${ANACONDASYS}/etc/profile.d/conda.csh`. Though it is unclear if this might have some other consequences.
+  This can fixed by removing the aforementioned line `PATH="/home/clas12/anaconda2/bin:$PATH"` (equivalent in `.cshrc`) and replacing it with `source ${ANACONDASYS}/etc/profile.d/conda.csh`. <s>Though it is unclear if this might have some other consequences.</s> Removing the change to the `PATH` variable prevents the user from using the Anaconda-Navigator and other utilities. Leaving variable as is and adding the `source` seems to work.
 
   The alternate method for activating conda environments `source activate <enviroment>` fails with the error: `activate: No such file or directory.`. Presumably this requieres adding `activate` to the `.cshrc` file?
