@@ -38,6 +38,8 @@
   ```
   PyROOT forums [post](https://root-forum.cern.ch/t/tmva-has-no-attribute-pymethodbase/25105) point to ROOT not having PyTMVA enabled, possibly caused by Numpy not being installed when it was built.
 
+  This is also a problem when trying to use `TMVA::PyMethodBase::PyInitializer()`.
+
 * Missing packages on NP-Phi
 
   Can't open jupyter notebook from terminal or from Anaconda. get the following error:
