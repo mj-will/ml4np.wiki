@@ -33,3 +33,10 @@
   '/home/mikew/.conda/envs/keras/lib/python2.7/site-packages', 
   '/home/mikew/.conda/envs/keras/lib/python2.7/site-packages/Mako-1.0.7-py2.7.egg']
   ```
+
+  Determined order of imports matters, must be:
+
+  ```
+  import keras
+  from ROOT import TMVA
+  ```
