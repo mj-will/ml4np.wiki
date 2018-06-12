@@ -9,7 +9,9 @@ Things to consider:
 * Get access to compute clusters
 
 We discussed the general direction of the project and what each of us will do.
+
 ---
+
 ### Meeting 18-06-04
 
 Discussed what Rui and Adam have done so far:
@@ -20,7 +22,9 @@ For the coming week:
 * Root and Root trees
 * Data
 * Look into NN and DNN in TMVA
+
 ---
+
 ### Meeting 18-06-11
 To do:
 * Plot models against each other to compare
