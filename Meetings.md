@@ -31,3 +31,11 @@ To do:
 * Start using new data (check nulls and ints)
 * Test more variations of neural networks
 * Boosted decision trees?
+
+---
+
+### Meeting 18-06-18
+To do:
+* Test case by case (topology and detector)
+* ROC curves based on different cuts
+* Train or retrain on cut data
