@@ -1,3 +1,4 @@
+UPDATE: System now stable and so all functionality working
 * PYTHONPATH and other environment variables
 
   Variable must be set correctly in .cshrc/.bashrc. For np-phi required:
