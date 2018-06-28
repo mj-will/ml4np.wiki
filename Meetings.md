@@ -36,8 +36,8 @@ To do:
 
 ### Meeting 18-06-18
 To do:
-* Test case by case (topology and detector)
-* ROC curves based on different cuts
+* ~~Test case by case (topology and detector)~~
+* ~~ROC curves based on different cuts~~
 * Train or retrain on cut data
 
 ---
@@ -45,8 +45,8 @@ To do:
 ### Meeting 18-06-26
 To do:
 * Look into S-Weights
-* Check parameters with histograms
-* Fix reader issue when used with vectors
-* MultiClass
-* Combine two backgrounds
+* ~~Check parameters with histograms~~
+* ~~Fix reader issue when used with vectors~~
+* ~~MultiClass~~
+* ~~Combine two backgrounds~~
 * Producing a class --> Meeting next week
