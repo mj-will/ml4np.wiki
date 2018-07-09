@@ -50,3 +50,11 @@ To do:
 * ~~MultiClass~~
 * ~~Combine two backgrounds~~
 * Producing a class --> Meeting next week
+
+---
+
+### Meeting 18-07-02
+To do:
+* Consider axis when making histogram plots
+* Test Kaon background
+* Test Pythia data
