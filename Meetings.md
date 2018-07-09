@@ -58,3 +58,11 @@ To do:
 * Consider axis when making histogram plots
 * Test Kaon background
 * Test Pythia data
+
+---
+
+### Meeting 18-07-09
+To do:
+* Write code!!!
+* Jupyter notebooks
+* Clustering?
